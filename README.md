@@ -1,10 +1,10 @@
-# ☕ Explorando Padrões de Projetos na Prática com Java
+#  Explorando Padrões de Projetos na Prática com Java
 
 [![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2.5-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![Swagger](https://img.shields.io/badge/Swagger-OpenAPI_3-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://swagger.io/)
 
-## 📋 Sobre o Projeto
+##  Sobre o Projeto
 
 Este repositório contém as implementações desenvolvidas durante o laboratório **"Explorando Padrões de Projetos na Prática com Java"**. O objetivo principal é demonstrar como os clássicos **Design Patterns (GoF)** são abstraídos, simplificados e aplicados de forma nativa e elegante utilizando o ecossistema **Spring Framework**.
 
@@ -12,7 +12,7 @@ A aplicação consiste em uma API RESTful profissional para gerenciamento de cli
 
 ---
 
-## 🧠 Padrões de Projeto Explorados
+##  Padrões de Projeto Explorados
 
 O projeto coloca em prática três padrões fundamentais da engenharia de software:
 
@@ -27,7 +27,7 @@ O projeto coloca em prática três padrões fundamentais da engenharia de softwa
 
 ---
 
-## 🏗️ Estrutura do Projeto
+##  Estrutura do Projeto
 
 ```text
 src/main/java/one/digitalinnovation/gof/
@@ -48,7 +48,7 @@ src/main/java/one/digitalinnovation/gof/
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 * **Java 17+**
 * **Spring Boot 3.2.5** (Web, Data JPA)
@@ -59,7 +59,7 @@ src/main/java/one/digitalinnovation/gof/
 
 ---
 
-## 🚀 Como Executar o Projeto
+##  Como Executar o Projeto
 
 ### Pré-requisitos
 
@@ -86,7 +86,7 @@ src/main/java/one/digitalinnovation/gof/
 
 ---
 
-## 📖 Documentação da API (Swagger)
+##  Documentação da API (Swagger)
 
 A API conta com interface interativa gerada pelo **Swagger UI**, permitindo testar todos os endpoints diretamente pelo navegador sem a necessidade de ferramentas externas.
 
@@ -102,7 +102,7 @@ A API conta com interface interativa gerada pelo **Swagger UI**, permitindo test
 
 ---
 
-## 🌐 Integração com ViaCEP
+##  Integração com ViaCEP
 
 Ao realizar uma requisição `POST` ou `PUT` enviando apenas o **nome** e o **CEP** do cliente, o sistema aciona o client **OpenFeign** (`ViaCepService`) para buscar os dados completos do endereço diretamente na base oficial do [ViaCEP](https://viacep.com.br/).
 
@@ -139,11 +139,3 @@ Ao realizar uma requisição `POST` ou `PUT` enviando apenas o **nome** e o **CE
 ```
 
 ---
-
-## 🤝 Contribuição
-
-Contribuições, issues e sugestões são sempre bem-vindas! Sinta-se à vontade para abrir um *Pull Request* ou relatar algum problema na aba de *Issues*.
-
-## 📝 Licença
-
-Este projeto foi desenvolvido para fins de estudo e portfólio, baseado nos conteúdos da **Digital Innovation One (DIO)**.
